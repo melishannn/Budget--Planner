@@ -1,6 +1,6 @@
 # 💰 Budget Planner
 
-![Budget Planner Demo](public/budget_planner.gif)
+![Budget Planner Demo](budget_planner.gif)
 
 ## 🧾 Project Description
 **Budget Planner** is a simple and minimalist web application designed to help you track your income and expenses effectively.  
